@@ -1,0 +1,12 @@
+
+   <div class="row    d-flex justify-content-center  bg-dark">
+<h2 class=" text bg-dark text-white font-weight-bolder mt-2 mb-4">
+    API call json place holder data..
+</h2></div>
+<div class="row bg-dark">
+    <div class="col-md-4" *ngFor="let postObj of postData">
+        <app-post-card [postObj]="postObj">
+
+        </app-post-card>
+    </div>
+</div>

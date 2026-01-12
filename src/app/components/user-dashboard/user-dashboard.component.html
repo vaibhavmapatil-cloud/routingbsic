@@ -1,0 +1,14 @@
+  <div class="row    d-flex justify-content-center  bg-dark">
+<h2 class=" text bg-dark text-white font-weight-bolder mt-2 mb-4">
+    API call json place holder data for user..
+</h2></div>
+
+
+    <div class="row bg-dark">
+        <div class="col-md-4 mb-5" *ngFor="let userObj of usersArr">
+            <app-user-card [employee]="userObj">
+
+            </app-user-card>
+        </div>
+    </div>
+

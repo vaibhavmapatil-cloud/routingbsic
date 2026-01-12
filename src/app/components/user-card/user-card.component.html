@@ -1,0 +1,38 @@
+<mat-card class="employee-card mb-3">
+
+  <mat-card-header>
+    <div mat-card-avatar class="avatar">
+      {{ employee.name.charAt(0) }}
+    </div>
+
+    <mat-card-title>{{ employee.name }}</mat-card-title>
+    <mat-card-subtitle>@{{ employee.username }}</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+
+    <p><mat-icon>email</mat-icon> {{ employee.email }}</p>
+    <p><mat-icon>phone</mat-icon> {{ employee.phone }}</p>
+    <p><mat-icon>language</mat-icon> {{ employee.website }}</p>
+
+    <mat-divider></mat-divider>
+
+    <h4>Address</h4>
+    <p>
+      {{ employee.address.street }}, {{ employee.address.suite }}<br>
+      {{ employee.address.city }} - {{ employee.address.zipcode }}
+    </p>
+
+    <mat-divider></mat-divider>
+
+    <h4>Company</h4>
+    <p><strong>{{ employee.company.name }}</strong></p>
+    <p><em>{{ employee.company.catchPhrase }}</em></p>
+    <p>{{ employee.company.bs }}</p>
+
+  </mat-card-content>
+
+</mat-card>
+
+
+

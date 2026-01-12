@@ -1,0 +1,33 @@
+
+<!-- <div class="container-fluid bg-dark"> -->
+    <div class="row    d-flex justify-content-center  bg-dark">
+<h2 class=" text bg-dark text-white font-weight-bolder mt-2">
+    roduct card static data..
+</h2></div>
+<div class="row  bg-dark">
+        <div class="col-md-4 mt-4 mb-2 bg-muted " *ngFor="let pro of product r ">
+            <mat-card class="example-card bg-warning mat-elevation-z14">
+                <mat-card-header>
+
+                    <div mat-card-avatar class="example-header-image"></div>
+                    <mat-card-title class="font-weight-bolder">{{pro.id}}. {{pro.title}}</mat-card-title>
+                    <mat-card-subtitle class="font-weight-bold">{{pro.subtitle}}</mat-card-subtitle>
+
+                </mat-card-header>
+                <mat-divider></mat-divider>
+                <img mat-card-image [src]="pro.imageUrl" title="{{pro.title}}" alt="{{pro.title}}">
+                <mat-card-content class="info mt-3 text-dark font-weight-normal">
+                    <p>
+                        {{pro.description}}
+                    </p>
+
+                </mat-card-content>
+                <mat-card-actions class="d-flex justify-content-between">
+                    <button mat-raised-button color="accent">LIKE</button>
+                    <button mat-raised-button color="primary">SHARE</button>
+                </mat-card-actions>
+            </mat-card>
+
+        </div>
+    </div>
+<!-- </div> -->
